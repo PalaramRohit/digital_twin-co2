@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+numpy
+pandas
+streamlit
+plotly
+pymongo
+python-dotenv
+streamlit-extras
+fpdf
